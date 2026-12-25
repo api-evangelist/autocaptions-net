@@ -1,4 +1,4 @@
-# autocaptions.net
+# Auto Captions
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,150 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-autocaptions.net is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://autocaptions.net
+Auto Captions is an online video captioning service that transcribes speech and burns word-by-word captions into short-form videos such as TikToks, Reels and talking-head clips. Users upload an MP4 or MOV up to ten minutes, pick a caption style, position and size, and receive a captioned MP4 along with SRT and VTT subtitle files. Jobs are priced from the measured video length, words can be corrected and a finished video can be re-rendered in another look without re-transcribing. The service exposes a studio UI, a documented HTTP API and an MCP server.
+
+**Areas:** Video · Captions · Subtitles · Transcription · Speech To Text · SRT · Video Editing · MCP
+
+## Auto Captions on APIs.io
+
+Everything profiled for Auto Captions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/autocaptions-net/](https://apis.io/providers/autocaptions-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Auto Captions API](https://apis.io/apis/autocaptions-net/autocaptions-net-api/) — Auto Captions API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-24); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [PostApiCaptionsJobsJobIdRestyleRequest](https://apis.io/schemas/autocaptions-net/autocaptions-net-post-api-captions-jobs-job-id-restyle-request/)
+- [PostApiCaptionsJobsRequest](https://apis.io/schemas/autocaptions-net/autocaptions-net-post-api-captions-jobs-request/)
+- [PostApiCaptionsSourcesRequest](https://apis.io/schemas/autocaptions-net/autocaptions-net-post-api-captions-sources-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Autocaptions Net Context](https://apis.io/jsonld/autocaptions-net/autocaptions-net-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Auto Captions Openapi Generated Overlay](https://apis.io/overlays/autocaptions-net/autocaptions-net-openapi-generated-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Auto Captions API Rules](https://apis.io/rules/autocaptions-net/autocaptions-net-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Auto Captions Authentication](https://apis.io/security/autocaptions-net/autocaptions-net-authentication/)
+- [Auto Captions Domain Security](https://apis.io/security/autocaptions-net/autocaptions-net-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Auto Captions Scopes](https://apis.io/scopes/autocaptions-net/autocaptions-net-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Auto Captions Plans Pricing](https://apis.io/plans/autocaptions-net/autocaptions-net-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Auto Captions Rate Limits](https://apis.io/rate-limits/autocaptions-net/autocaptions-net-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://autocaptions.net)
+- [Documentation](https://autocaptions.net/llms.txt)
+- [API reference](https://autocaptions.net/docs)
+- [Pricing](https://autocaptions.net/pricing)
+- [Support](https://autocaptions.net/support)
+- [Blog](https://autocaptions.net/blog)
+- [Terms of service](https://autocaptions.net/terms-of-service)
+- [Privacy policy](https://autocaptions.net/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 55.5** — strong · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 25.7 |
+| Developer ergonomics | 48.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 47.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 30.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/autocaptions-net/](https://apis.io/providers/autocaptions-net/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Auto Captions: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/autocaptions-net/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
